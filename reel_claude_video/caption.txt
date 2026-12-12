@@ -1,0 +1,38 @@
+클로드는 릴스를 못 봐요.
+링크를 줘도 제목이랑 설명 글만 읽고 대답해요.
+
+그래서 영상 도구 5개를 직접 깔아 봤어요.
+84초 릴스를 50장면으로 쪼개서 봤고,
+이 영상 효과음은 전부 earshot으로 만들었어요.
+
+① 찾기 · Agent Reach
+유튜브 자막, 레딧 글은 로그인 없이 읽어요
+② 받기 · yt-dlp
+링크 하나로 영상·소리를 파일로 저장해요
+③ 보기 · watch
+장면을 초 단위로 뽑아서 봐요
+④ 듣기 · earshot
+소리를 설명하고, 없는 효과음은 만들어요
+⑤ 만들기 · OpenMontage
+만들기 전에 기획안이랑 예상 비용부터 보여줘요
+
+⚠️ 클로드 '채팅'이 아니라 '클로드 코드'에서 써야 해요.
+
+📌 설치 명령어 11줄 (터미널에 한 줄씩)
+준비물: Python 3.10 이상, Node.js 22 이상, FFmpeg, Git, uv
+
+uv tool install yt-dlp
+npm i -g deno
+uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip
+agent-reach setup
+uv tool install "earshot[listen,mcp] @ git+https://github.com/Leonxlnx/earshot"
+claude plugin marketplace add bradautomates/claude-video
+claude plugin install watch@claude-video
+claude plugin marketplace add Leonxlnx/earshot
+claude plugin install earshot@earshot
+git clone https://github.com/calesthio/OpenMontage.git
+cd OpenMontage && make setup
+
+저장해 두고 주말에 깔아 보세요 🔖
+
+#클로드 #클로드코드 #AI툴 #AI활용 #릴스분석
